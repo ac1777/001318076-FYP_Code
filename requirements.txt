@@ -1,0 +1,17 @@
+# Lightweight Network Vulnerability Scanner – FYP
+# Mohammed Amaan Chowdhury (001318076)
+#
+# Install:  pip install -r requirements.txt
+# Nmap binary must also be installed:
+#   Linux  : sudo apt install nmap
+#   macOS  : brew install nmap
+#   Windows: https://nmap.org/download.html
+
+# Core
+python-nmap>=0.7.1
+
+# Reporting (PDF)
+reportlab>=4.0.0
+
+# CLI progress bar (optional – falls back to ASCII bar)
+tqdm>=4.65.0
